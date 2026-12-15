@@ -1,0 +1,2 @@
+ALTER TABLE `settings`
+    MODIFY COLUMN `alarm_enabled` TINYINT(1) NOT NULL DEFAULT 1;
